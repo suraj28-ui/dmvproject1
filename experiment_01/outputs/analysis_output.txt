@@ -1,0 +1,41 @@
+CSV and normalized JSON comparison: PASS (180 matching records)
+Rows: 180 | Columns: 10
+Date range: 2025-01-01 to 2025-06-29
+Total revenue: $10,910.38
+Average order revenue: $60.61
+Missing cells: 0
+Duplicate order IDs: 0
+
+Revenue by region:
+region
+South   $3,766.48
+West    $2,758.70
+North   $2,407.28
+East    $1,977.92
+
+Revenue by month:
+month
+2025-01   $1,978.88
+2025-02   $1,266.03
+2025-03   $2,012.06
+2025-04   $1,742.36
+2025-05   $2,403.64
+2025-06   $1,507.41
+Freq: M
+
+Units by category:
+category
+Electronics    278
+Stationery     238
+Lifestyle      172
+
+CSV preview:
+order_id order_date region customer_id      product    category  units  unit_price  discount_pct  revenue
+ORD-0001 2025-01-08  South       C-002 Water Bottle   Lifestyle      4       16.75          0.15    56.95
+ORD-0002 2025-06-12   East       C-033   Travel Mug   Lifestyle      5       19.25          0.15    81.81
+ORD-0003 2025-01-06   East       C-004     Notebook  Stationery      4        4.50          0.00    18.00
+ORD-0004 2025-03-17   West       C-040     Notebook  Stationery      7        4.50          0.15    26.77
+ORD-0005 2025-02-28  North       C-024    Desk Lamp Electronics      4       32.00          0.15   108.80
+ORD-0006 2025-03-27  South       C-034      USB Hub Electronics      6       21.50          0.10   116.10
+ORD-0007 2025-03-01   West       C-059 Water Bottle   Lifestyle      7       16.75          0.15    99.66
+ORD-0008 2025-03-16  South       C-041    Desk Lamp Electronics      1       32.00          0.05    30.40

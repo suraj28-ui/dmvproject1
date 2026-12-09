@@ -1,0 +1,181 @@
+order_id,order_date,region,customer_id,product,category,units,unit_price,discount_pct,revenue
+ORD-0001,2025-01-08,South,C-002,Water Bottle,Lifestyle,4,16.75,0.15,56.95
+ORD-0002,2025-06-12,East,C-033,Travel Mug,Lifestyle,5,19.25,0.15,81.81
+ORD-0003,2025-01-06,East,C-004,Notebook,Stationery,4,4.5,0.0,18.0
+ORD-0004,2025-03-17,West,C-040,Notebook,Stationery,7,4.5,0.15,26.77
+ORD-0005,2025-02-28,North,C-024,Desk Lamp,Electronics,4,32.0,0.15,108.8
+ORD-0006,2025-03-27,South,C-034,USB Hub,Electronics,6,21.5,0.1,116.1
+ORD-0007,2025-03-01,West,C-059,Water Bottle,Lifestyle,7,16.75,0.15,99.66
+ORD-0008,2025-03-16,South,C-041,Desk Lamp,Electronics,1,32.0,0.05,30.4
+ORD-0009,2025-03-17,North,C-012,Notebook,Stationery,1,4.5,0.15,3.82
+ORD-0010,2025-04-04,South,C-005,Pen Set,Stationery,5,8.25,0.15,35.06
+ORD-0011,2025-01-06,South,C-015,Desk Lamp,Electronics,5,32.0,0.1,144.0
+ORD-0012,2025-02-18,South,C-022,Desk Lamp,Electronics,4,32.0,0.05,121.6
+ORD-0013,2025-03-18,South,C-002,Travel Mug,Lifestyle,6,19.25,0.15,98.17
+ORD-0014,2025-05-07,South,C-046,Desk Lamp,Electronics,7,32.0,0.05,212.8
+ORD-0015,2025-05-01,North,C-041,USB Hub,Electronics,4,21.5,0.05,81.7
+ORD-0016,2025-03-15,West,C-028,USB Hub,Electronics,1,21.5,0.15,18.27
+ORD-0017,2025-02-15,North,C-007,Notebook,Stationery,3,4.5,0.05,12.82
+ORD-0018,2025-06-07,North,C-024,Water Bottle,Lifestyle,1,16.75,0.1,15.08
+ORD-0019,2025-03-17,West,C-037,Notebook,Stationery,6,4.5,0.15,22.95
+ORD-0020,2025-06-05,North,C-058,Notebook,Stationery,5,4.5,0.05,21.38
+ORD-0021,2025-05-31,North,C-049,USB Hub,Electronics,1,21.5,0.1,19.35
+ORD-0022,2025-03-30,North,C-048,Pen Set,Stationery,5,8.25,0.0,41.25
+ORD-0023,2025-04-19,East,C-041,Desk Lamp,Electronics,5,32.0,0.05,152.0
+ORD-0024,2025-04-16,North,C-028,USB Hub,Electronics,3,21.5,0.15,54.82
+ORD-0025,2025-06-02,South,C-003,Notebook,Stationery,3,4.5,0.0,13.5
+ORD-0026,2025-04-23,North,C-054,Notebook,Stationery,1,4.5,0.0,4.5
+ORD-0027,2025-06-22,North,C-059,Water Bottle,Lifestyle,1,16.75,0.1,15.08
+ORD-0028,2025-02-16,East,C-024,Travel Mug,Lifestyle,4,19.25,0.1,69.3
+ORD-0029,2025-03-08,West,C-037,Water Bottle,Lifestyle,3,16.75,0.0,50.25
+ORD-0030,2025-04-13,North,C-006,Water Bottle,Lifestyle,4,16.75,0.1,60.3
+ORD-0031,2025-05-06,West,C-024,Desk Lamp,Electronics,7,32.0,0.0,224.0
+ORD-0032,2025-05-02,East,C-042,Notebook,Stationery,6,4.5,0.15,22.95
+ORD-0033,2025-05-07,East,C-039,USB Hub,Electronics,5,21.5,0.15,91.38
+ORD-0034,2025-01-27,East,C-014,USB Hub,Electronics,5,21.5,0.05,102.12
+ORD-0035,2025-03-30,North,C-033,Water Bottle,Lifestyle,5,16.75,0.0,83.75
+ORD-0036,2025-01-09,West,C-055,USB Hub,Electronics,3,21.5,0.0,64.5
+ORD-0037,2025-04-29,South,C-025,Desk Lamp,Electronics,1,32.0,0.1,28.8
+ORD-0038,2025-05-13,West,C-054,Notebook,Stationery,2,4.5,0.1,8.1
+ORD-0039,2025-01-11,North,C-010,Water Bottle,Lifestyle,5,16.75,0.15,71.19
+ORD-0040,2025-06-25,North,C-036,Pen Set,Stationery,4,8.25,0.05,31.35
+ORD-0041,2025-04-15,South,C-043,Desk Lamp,Electronics,4,32.0,0.15,108.8
+ORD-0042,2025-06-23,South,C-017,Notebook,Stationery,7,4.5,0.1,28.35
+ORD-0043,2025-05-02,South,C-053,USB Hub,Electronics,7,21.5,0.05,142.97
+ORD-0044,2025-01-13,South,C-037,Desk Lamp,Electronics,7,32.0,0.15,190.4
+ORD-0045,2025-06-10,West,C-017,Desk Lamp,Electronics,3,32.0,0.1,86.4
+ORD-0046,2025-01-29,East,C-048,USB Hub,Electronics,1,21.5,0.05,20.43
+ORD-0047,2025-06-13,East,C-048,Notebook,Stationery,1,4.5,0.15,3.82
+ORD-0048,2025-05-08,South,C-012,Desk Lamp,Electronics,4,32.0,0.15,108.8
+ORD-0049,2025-01-12,North,C-056,Water Bottle,Lifestyle,3,16.75,0.15,42.71
+ORD-0050,2025-06-01,West,C-008,Travel Mug,Lifestyle,5,19.25,0.0,96.25
+ORD-0051,2025-04-19,South,C-003,Pen Set,Stationery,3,8.25,0.05,23.51
+ORD-0052,2025-02-02,West,C-024,Water Bottle,Lifestyle,6,16.75,0.15,85.42
+ORD-0053,2025-03-21,North,C-038,Desk Lamp,Electronics,2,32.0,0.1,57.6
+ORD-0054,2025-02-01,North,C-017,Desk Lamp,Electronics,3,32.0,0.1,86.4
+ORD-0055,2025-04-05,South,C-011,Water Bottle,Lifestyle,3,16.75,0.0,50.25
+ORD-0056,2025-02-14,North,C-013,Pen Set,Stationery,1,8.25,0.1,7.42
+ORD-0057,2025-02-03,East,C-040,Pen Set,Stationery,4,8.25,0.1,29.7
+ORD-0058,2025-01-20,South,C-032,Desk Lamp,Electronics,3,32.0,0.0,96.0
+ORD-0059,2025-04-17,East,C-030,USB Hub,Electronics,1,21.5,0.1,19.35
+ORD-0060,2025-02-18,East,C-002,Travel Mug,Lifestyle,3,19.25,0.15,49.09
+ORD-0061,2025-02-01,North,C-035,Pen Set,Stationery,7,8.25,0.0,57.75
+ORD-0062,2025-02-18,South,C-026,Desk Lamp,Electronics,3,32.0,0.15,81.6
+ORD-0063,2025-02-08,West,C-027,Travel Mug,Lifestyle,5,19.25,0.15,81.81
+ORD-0064,2025-04-12,North,C-057,Travel Mug,Lifestyle,3,19.25,0.05,54.86
+ORD-0065,2025-05-22,North,C-027,Water Bottle,Lifestyle,4,16.75,0.1,60.3
+ORD-0066,2025-05-20,North,C-024,USB Hub,Electronics,3,21.5,0.0,64.5
+ORD-0067,2025-01-02,North,C-042,Water Bottle,Lifestyle,2,16.75,0.15,28.47
+ORD-0068,2025-05-01,North,C-041,Pen Set,Stationery,6,8.25,0.15,42.07
+ORD-0069,2025-01-07,South,C-054,Notebook,Stationery,1,4.5,0.05,4.27
+ORD-0070,2025-05-05,East,C-023,USB Hub,Electronics,4,21.5,0.1,77.4
+ORD-0071,2025-02-16,East,C-052,Pen Set,Stationery,5,8.25,0.15,35.06
+ORD-0072,2025-04-25,North,C-008,USB Hub,Electronics,4,21.5,0.05,81.7
+ORD-0073,2025-03-28,North,C-022,Pen Set,Stationery,6,8.25,0.1,44.55
+ORD-0074,2025-01-10,North,C-041,USB Hub,Electronics,6,21.5,0.0,129.0
+ORD-0075,2025-01-14,North,C-034,Water Bottle,Lifestyle,1,16.75,0.15,14.24
+ORD-0076,2025-05-17,East,C-018,Pen Set,Stationery,1,8.25,0.15,7.01
+ORD-0077,2025-02-25,South,C-014,USB Hub,Electronics,2,21.5,0.1,38.7
+ORD-0078,2025-06-21,West,C-019,USB Hub,Electronics,2,21.5,0.0,43.0
+ORD-0079,2025-02-27,South,C-051,Pen Set,Stationery,2,8.25,0.05,15.67
+ORD-0080,2025-05-26,West,C-053,Desk Lamp,Electronics,6,32.0,0.1,172.8
+ORD-0081,2025-06-15,East,C-032,Water Bottle,Lifestyle,7,16.75,0.05,111.39
+ORD-0082,2025-02-20,South,C-032,USB Hub,Electronics,1,21.5,0.0,21.5
+ORD-0083,2025-04-08,West,C-058,Water Bottle,Lifestyle,3,16.75,0.05,47.74
+ORD-0084,2025-06-16,North,C-014,USB Hub,Electronics,5,21.5,0.05,102.12
+ORD-0085,2025-03-25,South,C-033,Travel Mug,Lifestyle,3,19.25,0.1,51.98
+ORD-0086,2025-05-14,East,C-044,Notebook,Stationery,5,4.5,0.1,20.25
+ORD-0087,2025-05-28,West,C-021,USB Hub,Electronics,1,21.5,0.05,20.43
+ORD-0088,2025-04-15,West,C-057,Travel Mug,Lifestyle,3,19.25,0.0,57.75
+ORD-0089,2025-04-05,North,C-059,Desk Lamp,Electronics,1,32.0,0.15,27.2
+ORD-0090,2025-02-25,South,C-020,Notebook,Stationery,6,4.5,0.0,27.0
+ORD-0091,2025-06-27,South,C-006,Travel Mug,Lifestyle,2,19.25,0.05,36.57
+ORD-0092,2025-04-19,West,C-020,Pen Set,Stationery,7,8.25,0.05,54.86
+ORD-0093,2025-03-23,West,C-040,Notebook,Stationery,2,4.5,0.05,8.55
+ORD-0094,2025-01-22,East,C-057,Pen Set,Stationery,1,8.25,0.15,7.01
+ORD-0095,2025-03-28,East,C-057,Travel Mug,Lifestyle,4,19.25,0.1,69.3
+ORD-0096,2025-01-16,North,C-022,Desk Lamp,Electronics,4,32.0,0.1,115.2
+ORD-0097,2025-05-15,South,C-037,Notebook,Stationery,5,4.5,0.05,21.38
+ORD-0098,2025-05-08,South,C-001,USB Hub,Electronics,4,21.5,0.05,81.7
+ORD-0099,2025-06-29,East,C-032,Notebook,Stationery,2,4.5,0.1,8.1
+ORD-0100,2025-01-13,North,C-008,USB Hub,Electronics,6,21.5,0.1,116.1
+ORD-0101,2025-04-08,South,C-031,USB Hub,Electronics,6,21.5,0.0,129.0
+ORD-0102,2025-02-25,West,C-017,Water Bottle,Lifestyle,3,16.75,0.1,45.23
+ORD-0103,2025-04-25,East,C-017,Notebook,Stationery,6,4.5,0.0,27.0
+ORD-0104,2025-03-12,South,C-023,Desk Lamp,Electronics,3,32.0,0.1,86.4
+ORD-0105,2025-05-15,East,C-009,USB Hub,Electronics,4,21.5,0.15,73.1
+ORD-0106,2025-04-23,South,C-016,Travel Mug,Lifestyle,5,19.25,0.0,96.25
+ORD-0107,2025-01-01,West,C-015,Notebook,Stationery,5,4.5,0.1,20.25
+ORD-0108,2025-03-02,East,C-027,Desk Lamp,Electronics,3,32.0,0.05,91.2
+ORD-0109,2025-05-03,West,C-018,Desk Lamp,Electronics,5,32.0,0.05,152.0
+ORD-0110,2025-06-17,South,C-018,USB Hub,Electronics,5,21.5,0.05,102.12
+ORD-0111,2025-01-04,East,C-003,Water Bottle,Lifestyle,1,16.75,0.1,15.08
+ORD-0112,2025-01-11,South,C-044,USB Hub,Electronics,1,21.5,0.1,19.35
+ORD-0113,2025-06-15,East,C-022,Water Bottle,Lifestyle,1,16.75,0.0,16.75
+ORD-0114,2025-05-14,East,C-008,Notebook,Stationery,4,4.5,0.05,17.1
+ORD-0115,2025-06-17,East,C-016,Pen Set,Stationery,1,8.25,0.1,7.42
+ORD-0116,2025-06-24,South,C-008,Pen Set,Stationery,1,8.25,0.05,7.84
+ORD-0117,2025-01-25,North,C-043,USB Hub,Electronics,4,21.5,0.15,73.1
+ORD-0118,2025-04-17,South,C-054,Notebook,Stationery,2,4.5,0.15,7.65
+ORD-0119,2025-06-21,South,C-020,Desk Lamp,Electronics,7,32.0,0.15,190.4
+ORD-0120,2025-05-01,South,C-055,Pen Set,Stationery,1,8.25,0.0,8.25
+ORD-0121,2025-04-08,South,C-038,Travel Mug,Lifestyle,1,19.25,0.15,16.36
+ORD-0122,2025-03-29,East,C-056,Notebook,Stationery,1,4.5,0.1,4.05
+ORD-0123,2025-06-21,East,C-029,USB Hub,Electronics,1,21.5,0.1,19.35
+ORD-0124,2025-02-12,West,C-007,Pen Set,Stationery,7,8.25,0.1,51.98
+ORD-0125,2025-01-02,West,C-010,Travel Mug,Lifestyle,7,19.25,0.05,128.01
+ORD-0126,2025-04-11,North,C-057,Desk Lamp,Electronics,2,32.0,0.15,54.4
+ORD-0127,2025-02-23,West,C-052,Notebook,Stationery,4,4.5,0.0,18.0
+ORD-0128,2025-01-13,South,C-023,USB Hub,Electronics,1,21.5,0.0,21.5
+ORD-0129,2025-03-29,East,C-044,Pen Set,Stationery,6,8.25,0.15,42.07
+ORD-0130,2025-04-15,West,C-010,Travel Mug,Lifestyle,1,19.25,0.05,18.29
+ORD-0131,2025-06-25,West,C-054,Travel Mug,Lifestyle,7,19.25,0.0,134.75
+ORD-0132,2025-05-15,East,C-003,Desk Lamp,Electronics,5,32.0,0.15,136.0
+ORD-0133,2025-05-05,West,C-058,Desk Lamp,Electronics,2,32.0,0.0,64.0
+ORD-0134,2025-03-28,East,C-053,USB Hub,Electronics,7,21.5,0.0,150.5
+ORD-0135,2025-03-25,West,C-006,Pen Set,Stationery,7,8.25,0.1,51.98
+ORD-0136,2025-04-23,West,C-031,USB Hub,Electronics,4,21.5,0.1,77.4
+ORD-0137,2025-02-26,East,C-031,Travel Mug,Lifestyle,7,19.25,0.0,134.75
+ORD-0138,2025-03-22,North,C-014,Pen Set,Stationery,4,8.25,0.0,33.0
+ORD-0139,2025-05-11,West,C-040,USB Hub,Electronics,1,21.5,0.1,19.35
+ORD-0140,2025-01-11,South,C-039,Pen Set,Stationery,3,8.25,0.0,24.75
+ORD-0141,2025-03-16,South,C-049,Water Bottle,Lifestyle,7,16.75,0.15,99.66
+ORD-0142,2025-04-05,South,C-013,Desk Lamp,Electronics,3,32.0,0.15,81.6
+ORD-0143,2025-04-02,South,C-051,Water Bottle,Lifestyle,7,16.75,0.15,99.66
+ORD-0144,2025-03-30,West,C-052,Water Bottle,Lifestyle,5,16.75,0.05,79.56
+ORD-0145,2025-05-27,East,C-007,Travel Mug,Lifestyle,1,19.25,0.15,16.36
+ORD-0146,2025-03-12,West,C-014,USB Hub,Electronics,2,21.5,0.05,40.85
+ORD-0147,2025-01-31,South,C-047,USB Hub,Electronics,7,21.5,0.05,142.97
+ORD-0148,2025-05-03,South,C-026,Water Bottle,Lifestyle,1,16.75,0.0,16.75
+ORD-0149,2025-03-03,North,C-052,Pen Set,Stationery,3,8.25,0.1,22.28
+ORD-0150,2025-06-16,South,C-004,Water Bottle,Lifestyle,6,16.75,0.0,100.5
+ORD-0151,2025-05-06,West,C-028,Pen Set,Stationery,2,8.25,0.1,14.85
+ORD-0152,2025-01-01,West,C-014,USB Hub,Electronics,1,21.5,0.15,18.27
+ORD-0153,2025-04-10,South,C-011,Water Bottle,Lifestyle,4,16.75,0.05,63.65
+ORD-0154,2025-06-26,South,C-043,Pen Set,Stationery,1,8.25,0.1,7.42
+ORD-0155,2025-02-07,South,C-005,Pen Set,Stationery,1,8.25,0.15,7.01
+ORD-0156,2025-03-15,North,C-008,Desk Lamp,Electronics,5,32.0,0.0,160.0
+ORD-0157,2025-01-16,West,C-053,Notebook,Stationery,6,4.5,0.15,22.95
+ORD-0158,2025-05-24,South,C-030,USB Hub,Electronics,1,21.5,0.1,19.35
+ORD-0159,2025-03-23,West,C-001,Pen Set,Stationery,4,8.25,0.0,33.0
+ORD-0160,2025-03-01,North,C-059,Notebook,Stationery,3,4.5,0.1,12.15
+ORD-0161,2025-03-21,West,C-014,Notebook,Stationery,6,4.5,0.05,25.65
+ORD-0162,2025-01-25,South,C-035,Pen Set,Stationery,1,8.25,0.15,7.01
+ORD-0163,2025-01-27,East,C-059,USB Hub,Electronics,6,21.5,0.1,116.1
+ORD-0164,2025-04-26,South,C-029,Desk Lamp,Electronics,6,32.0,0.05,182.4
+ORD-0165,2025-06-05,North,C-029,Pen Set,Stationery,3,8.25,0.0,24.75
+ORD-0166,2025-01-26,East,C-038,Notebook,Stationery,3,4.5,0.0,13.5
+ORD-0167,2025-04-17,West,C-002,Desk Lamp,Electronics,1,32.0,0.15,27.2
+ORD-0168,2025-03-07,West,C-058,USB Hub,Electronics,6,21.5,0.1,116.1
+ORD-0169,2025-01-08,West,C-024,USB Hub,Electronics,7,21.5,0.1,135.45
+ORD-0170,2025-05-11,South,C-047,USB Hub,Electronics,7,21.5,0.0,150.5
+ORD-0171,2025-03-24,West,C-043,Pen Set,Stationery,6,8.25,0.15,42.07
+ORD-0172,2025-02-24,South,C-035,Notebook,Stationery,7,4.5,0.05,29.92
+ORD-0173,2025-05-18,East,C-055,USB Hub,Electronics,5,21.5,0.05,102.12
+ORD-0174,2025-06-05,South,C-028,Pen Set,Stationery,2,8.25,0.1,14.85
+ORD-0175,2025-05-04,South,C-047,Notebook,Stationery,3,4.5,0.15,11.47
+ORD-0176,2025-03-04,North,C-038,Travel Mug,Lifestyle,6,19.25,0.15,98.17
+ORD-0177,2025-05-21,North,C-036,USB Hub,Electronics,6,21.5,0.05,122.55
+ORD-0178,2025-06-21,West,C-015,Desk Lamp,Electronics,5,32.0,0.05,152.0
+ORD-0179,2025-02-05,North,C-058,Pen Set,Stationery,6,8.25,0.0,49.5
+ORD-0180,2025-06-23,South,C-007,Pen Set,Stationery,5,8.25,0.15,35.06

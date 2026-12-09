@@ -1,0 +1,3242 @@
+[
+  {
+    "order_id": "ORD-0001",
+    "order_date": "2025-01-08",
+    "customer": {
+      "id": "C-002",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 4,
+        "unit_price": 16.75,
+        "discount_pct": 0.15,
+        "revenue": 56.95
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0002",
+    "order_date": "2025-06-12",
+    "customer": {
+      "id": "C-033",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 5,
+        "unit_price": 19.25,
+        "discount_pct": 0.15,
+        "revenue": 81.81
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0003",
+    "order_date": "2025-01-06",
+    "customer": {
+      "id": "C-004",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 4,
+        "unit_price": 4.5,
+        "discount_pct": 0.0,
+        "revenue": 18.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0004",
+    "order_date": "2025-03-17",
+    "customer": {
+      "id": "C-040",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 7,
+        "unit_price": 4.5,
+        "discount_pct": 0.15,
+        "revenue": 26.77
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0005",
+    "order_date": "2025-02-28",
+    "customer": {
+      "id": "C-024",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 32.0,
+        "discount_pct": 0.15,
+        "revenue": 108.8
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0006",
+    "order_date": "2025-03-27",
+    "customer": {
+      "id": "C-034",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 6,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 116.1
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0007",
+    "order_date": "2025-03-01",
+    "customer": {
+      "id": "C-059",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 7,
+        "unit_price": 16.75,
+        "discount_pct": 0.15,
+        "revenue": 99.66
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0008",
+    "order_date": "2025-03-16",
+    "customer": {
+      "id": "C-041",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 32.0,
+        "discount_pct": 0.05,
+        "revenue": 30.4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0009",
+    "order_date": "2025-03-17",
+    "customer": {
+      "id": "C-012",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 4.5,
+        "discount_pct": 0.15,
+        "revenue": 3.82
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0010",
+    "order_date": "2025-04-04",
+    "customer": {
+      "id": "C-005",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 5,
+        "unit_price": 8.25,
+        "discount_pct": 0.15,
+        "revenue": 35.06
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0011",
+    "order_date": "2025-01-06",
+    "customer": {
+      "id": "C-015",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 5,
+        "unit_price": 32.0,
+        "discount_pct": 0.1,
+        "revenue": 144.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0012",
+    "order_date": "2025-02-18",
+    "customer": {
+      "id": "C-022",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 32.0,
+        "discount_pct": 0.05,
+        "revenue": 121.6
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0013",
+    "order_date": "2025-03-18",
+    "customer": {
+      "id": "C-002",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 6,
+        "unit_price": 19.25,
+        "discount_pct": 0.15,
+        "revenue": 98.17
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0014",
+    "order_date": "2025-05-07",
+    "customer": {
+      "id": "C-046",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 7,
+        "unit_price": 32.0,
+        "discount_pct": 0.05,
+        "revenue": 212.8
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0015",
+    "order_date": "2025-05-01",
+    "customer": {
+      "id": "C-041",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 81.7
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0016",
+    "order_date": "2025-03-15",
+    "customer": {
+      "id": "C-028",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.15,
+        "revenue": 18.27
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0017",
+    "order_date": "2025-02-15",
+    "customer": {
+      "id": "C-007",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 3,
+        "unit_price": 4.5,
+        "discount_pct": 0.05,
+        "revenue": 12.82
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0018",
+    "order_date": "2025-06-07",
+    "customer": {
+      "id": "C-024",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 1,
+        "unit_price": 16.75,
+        "discount_pct": 0.1,
+        "revenue": 15.08
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0019",
+    "order_date": "2025-03-17",
+    "customer": {
+      "id": "C-037",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 6,
+        "unit_price": 4.5,
+        "discount_pct": 0.15,
+        "revenue": 22.95
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0020",
+    "order_date": "2025-06-05",
+    "customer": {
+      "id": "C-058",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 5,
+        "unit_price": 4.5,
+        "discount_pct": 0.05,
+        "revenue": 21.38
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0021",
+    "order_date": "2025-05-31",
+    "customer": {
+      "id": "C-049",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 19.35
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0022",
+    "order_date": "2025-03-30",
+    "customer": {
+      "id": "C-048",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 5,
+        "unit_price": 8.25,
+        "discount_pct": 0.0,
+        "revenue": 41.25
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0023",
+    "order_date": "2025-04-19",
+    "customer": {
+      "id": "C-041",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 5,
+        "unit_price": 32.0,
+        "discount_pct": 0.05,
+        "revenue": 152.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0024",
+    "order_date": "2025-04-16",
+    "customer": {
+      "id": "C-028",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 3,
+        "unit_price": 21.5,
+        "discount_pct": 0.15,
+        "revenue": 54.82
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0025",
+    "order_date": "2025-06-02",
+    "customer": {
+      "id": "C-003",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 3,
+        "unit_price": 4.5,
+        "discount_pct": 0.0,
+        "revenue": 13.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0026",
+    "order_date": "2025-04-23",
+    "customer": {
+      "id": "C-054",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 4.5,
+        "discount_pct": 0.0,
+        "revenue": 4.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0027",
+    "order_date": "2025-06-22",
+    "customer": {
+      "id": "C-059",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 1,
+        "unit_price": 16.75,
+        "discount_pct": 0.1,
+        "revenue": 15.08
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0028",
+    "order_date": "2025-02-16",
+    "customer": {
+      "id": "C-024",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 4,
+        "unit_price": 19.25,
+        "discount_pct": 0.1,
+        "revenue": 69.3
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0029",
+    "order_date": "2025-03-08",
+    "customer": {
+      "id": "C-037",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 3,
+        "unit_price": 16.75,
+        "discount_pct": 0.0,
+        "revenue": 50.25
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0030",
+    "order_date": "2025-04-13",
+    "customer": {
+      "id": "C-006",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 4,
+        "unit_price": 16.75,
+        "discount_pct": 0.1,
+        "revenue": 60.3
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0031",
+    "order_date": "2025-05-06",
+    "customer": {
+      "id": "C-024",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 7,
+        "unit_price": 32.0,
+        "discount_pct": 0.0,
+        "revenue": 224.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0032",
+    "order_date": "2025-05-02",
+    "customer": {
+      "id": "C-042",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 6,
+        "unit_price": 4.5,
+        "discount_pct": 0.15,
+        "revenue": 22.95
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0033",
+    "order_date": "2025-05-07",
+    "customer": {
+      "id": "C-039",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 5,
+        "unit_price": 21.5,
+        "discount_pct": 0.15,
+        "revenue": 91.38
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0034",
+    "order_date": "2025-01-27",
+    "customer": {
+      "id": "C-014",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 5,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 102.12
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0035",
+    "order_date": "2025-03-30",
+    "customer": {
+      "id": "C-033",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 5,
+        "unit_price": 16.75,
+        "discount_pct": 0.0,
+        "revenue": 83.75
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0036",
+    "order_date": "2025-01-09",
+    "customer": {
+      "id": "C-055",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 3,
+        "unit_price": 21.5,
+        "discount_pct": 0.0,
+        "revenue": 64.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0037",
+    "order_date": "2025-04-29",
+    "customer": {
+      "id": "C-025",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 32.0,
+        "discount_pct": 0.1,
+        "revenue": 28.8
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0038",
+    "order_date": "2025-05-13",
+    "customer": {
+      "id": "C-054",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 2,
+        "unit_price": 4.5,
+        "discount_pct": 0.1,
+        "revenue": 8.1
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0039",
+    "order_date": "2025-01-11",
+    "customer": {
+      "id": "C-010",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 5,
+        "unit_price": 16.75,
+        "discount_pct": 0.15,
+        "revenue": 71.19
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0040",
+    "order_date": "2025-06-25",
+    "customer": {
+      "id": "C-036",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 4,
+        "unit_price": 8.25,
+        "discount_pct": 0.05,
+        "revenue": 31.35
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0041",
+    "order_date": "2025-04-15",
+    "customer": {
+      "id": "C-043",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 32.0,
+        "discount_pct": 0.15,
+        "revenue": 108.8
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0042",
+    "order_date": "2025-06-23",
+    "customer": {
+      "id": "C-017",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 7,
+        "unit_price": 4.5,
+        "discount_pct": 0.1,
+        "revenue": 28.35
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0043",
+    "order_date": "2025-05-02",
+    "customer": {
+      "id": "C-053",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 7,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 142.97
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0044",
+    "order_date": "2025-01-13",
+    "customer": {
+      "id": "C-037",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 7,
+        "unit_price": 32.0,
+        "discount_pct": 0.15,
+        "revenue": 190.4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0045",
+    "order_date": "2025-06-10",
+    "customer": {
+      "id": "C-017",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 3,
+        "unit_price": 32.0,
+        "discount_pct": 0.1,
+        "revenue": 86.4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0046",
+    "order_date": "2025-01-29",
+    "customer": {
+      "id": "C-048",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 20.43
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0047",
+    "order_date": "2025-06-13",
+    "customer": {
+      "id": "C-048",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 4.5,
+        "discount_pct": 0.15,
+        "revenue": 3.82
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0048",
+    "order_date": "2025-05-08",
+    "customer": {
+      "id": "C-012",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 32.0,
+        "discount_pct": 0.15,
+        "revenue": 108.8
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0049",
+    "order_date": "2025-01-12",
+    "customer": {
+      "id": "C-056",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 3,
+        "unit_price": 16.75,
+        "discount_pct": 0.15,
+        "revenue": 42.71
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0050",
+    "order_date": "2025-06-01",
+    "customer": {
+      "id": "C-008",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 5,
+        "unit_price": 19.25,
+        "discount_pct": 0.0,
+        "revenue": 96.25
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0051",
+    "order_date": "2025-04-19",
+    "customer": {
+      "id": "C-003",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 3,
+        "unit_price": 8.25,
+        "discount_pct": 0.05,
+        "revenue": 23.51
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0052",
+    "order_date": "2025-02-02",
+    "customer": {
+      "id": "C-024",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 6,
+        "unit_price": 16.75,
+        "discount_pct": 0.15,
+        "revenue": 85.42
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0053",
+    "order_date": "2025-03-21",
+    "customer": {
+      "id": "C-038",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 2,
+        "unit_price": 32.0,
+        "discount_pct": 0.1,
+        "revenue": 57.6
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0054",
+    "order_date": "2025-02-01",
+    "customer": {
+      "id": "C-017",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 3,
+        "unit_price": 32.0,
+        "discount_pct": 0.1,
+        "revenue": 86.4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0055",
+    "order_date": "2025-04-05",
+    "customer": {
+      "id": "C-011",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 3,
+        "unit_price": 16.75,
+        "discount_pct": 0.0,
+        "revenue": 50.25
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0056",
+    "order_date": "2025-02-14",
+    "customer": {
+      "id": "C-013",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 8.25,
+        "discount_pct": 0.1,
+        "revenue": 7.42
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0057",
+    "order_date": "2025-02-03",
+    "customer": {
+      "id": "C-040",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 4,
+        "unit_price": 8.25,
+        "discount_pct": 0.1,
+        "revenue": 29.7
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0058",
+    "order_date": "2025-01-20",
+    "customer": {
+      "id": "C-032",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 3,
+        "unit_price": 32.0,
+        "discount_pct": 0.0,
+        "revenue": 96.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0059",
+    "order_date": "2025-04-17",
+    "customer": {
+      "id": "C-030",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 19.35
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0060",
+    "order_date": "2025-02-18",
+    "customer": {
+      "id": "C-002",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 3,
+        "unit_price": 19.25,
+        "discount_pct": 0.15,
+        "revenue": 49.09
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0061",
+    "order_date": "2025-02-01",
+    "customer": {
+      "id": "C-035",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 7,
+        "unit_price": 8.25,
+        "discount_pct": 0.0,
+        "revenue": 57.75
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0062",
+    "order_date": "2025-02-18",
+    "customer": {
+      "id": "C-026",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 3,
+        "unit_price": 32.0,
+        "discount_pct": 0.15,
+        "revenue": 81.6
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0063",
+    "order_date": "2025-02-08",
+    "customer": {
+      "id": "C-027",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 5,
+        "unit_price": 19.25,
+        "discount_pct": 0.15,
+        "revenue": 81.81
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0064",
+    "order_date": "2025-04-12",
+    "customer": {
+      "id": "C-057",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 3,
+        "unit_price": 19.25,
+        "discount_pct": 0.05,
+        "revenue": 54.86
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0065",
+    "order_date": "2025-05-22",
+    "customer": {
+      "id": "C-027",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 4,
+        "unit_price": 16.75,
+        "discount_pct": 0.1,
+        "revenue": 60.3
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0066",
+    "order_date": "2025-05-20",
+    "customer": {
+      "id": "C-024",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 3,
+        "unit_price": 21.5,
+        "discount_pct": 0.0,
+        "revenue": 64.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0067",
+    "order_date": "2025-01-02",
+    "customer": {
+      "id": "C-042",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 2,
+        "unit_price": 16.75,
+        "discount_pct": 0.15,
+        "revenue": 28.47
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0068",
+    "order_date": "2025-05-01",
+    "customer": {
+      "id": "C-041",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 6,
+        "unit_price": 8.25,
+        "discount_pct": 0.15,
+        "revenue": 42.07
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0069",
+    "order_date": "2025-01-07",
+    "customer": {
+      "id": "C-054",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 4.5,
+        "discount_pct": 0.05,
+        "revenue": 4.27
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0070",
+    "order_date": "2025-05-05",
+    "customer": {
+      "id": "C-023",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 77.4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0071",
+    "order_date": "2025-02-16",
+    "customer": {
+      "id": "C-052",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 5,
+        "unit_price": 8.25,
+        "discount_pct": 0.15,
+        "revenue": 35.06
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0072",
+    "order_date": "2025-04-25",
+    "customer": {
+      "id": "C-008",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 81.7
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0073",
+    "order_date": "2025-03-28",
+    "customer": {
+      "id": "C-022",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 6,
+        "unit_price": 8.25,
+        "discount_pct": 0.1,
+        "revenue": 44.55
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0074",
+    "order_date": "2025-01-10",
+    "customer": {
+      "id": "C-041",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 6,
+        "unit_price": 21.5,
+        "discount_pct": 0.0,
+        "revenue": 129.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0075",
+    "order_date": "2025-01-14",
+    "customer": {
+      "id": "C-034",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 1,
+        "unit_price": 16.75,
+        "discount_pct": 0.15,
+        "revenue": 14.24
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0076",
+    "order_date": "2025-05-17",
+    "customer": {
+      "id": "C-018",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 8.25,
+        "discount_pct": 0.15,
+        "revenue": 7.01
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0077",
+    "order_date": "2025-02-25",
+    "customer": {
+      "id": "C-014",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 2,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 38.7
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0078",
+    "order_date": "2025-06-21",
+    "customer": {
+      "id": "C-019",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 2,
+        "unit_price": 21.5,
+        "discount_pct": 0.0,
+        "revenue": 43.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0079",
+    "order_date": "2025-02-27",
+    "customer": {
+      "id": "C-051",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 2,
+        "unit_price": 8.25,
+        "discount_pct": 0.05,
+        "revenue": 15.67
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0080",
+    "order_date": "2025-05-26",
+    "customer": {
+      "id": "C-053",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 6,
+        "unit_price": 32.0,
+        "discount_pct": 0.1,
+        "revenue": 172.8
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0081",
+    "order_date": "2025-06-15",
+    "customer": {
+      "id": "C-032",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 7,
+        "unit_price": 16.75,
+        "discount_pct": 0.05,
+        "revenue": 111.39
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0082",
+    "order_date": "2025-02-20",
+    "customer": {
+      "id": "C-032",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.0,
+        "revenue": 21.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0083",
+    "order_date": "2025-04-08",
+    "customer": {
+      "id": "C-058",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 3,
+        "unit_price": 16.75,
+        "discount_pct": 0.05,
+        "revenue": 47.74
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0084",
+    "order_date": "2025-06-16",
+    "customer": {
+      "id": "C-014",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 5,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 102.12
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0085",
+    "order_date": "2025-03-25",
+    "customer": {
+      "id": "C-033",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 3,
+        "unit_price": 19.25,
+        "discount_pct": 0.1,
+        "revenue": 51.98
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0086",
+    "order_date": "2025-05-14",
+    "customer": {
+      "id": "C-044",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 5,
+        "unit_price": 4.5,
+        "discount_pct": 0.1,
+        "revenue": 20.25
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0087",
+    "order_date": "2025-05-28",
+    "customer": {
+      "id": "C-021",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 20.43
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0088",
+    "order_date": "2025-04-15",
+    "customer": {
+      "id": "C-057",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 3,
+        "unit_price": 19.25,
+        "discount_pct": 0.0,
+        "revenue": 57.75
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0089",
+    "order_date": "2025-04-05",
+    "customer": {
+      "id": "C-059",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 32.0,
+        "discount_pct": 0.15,
+        "revenue": 27.2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0090",
+    "order_date": "2025-02-25",
+    "customer": {
+      "id": "C-020",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 6,
+        "unit_price": 4.5,
+        "discount_pct": 0.0,
+        "revenue": 27.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0091",
+    "order_date": "2025-06-27",
+    "customer": {
+      "id": "C-006",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 2,
+        "unit_price": 19.25,
+        "discount_pct": 0.05,
+        "revenue": 36.57
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0092",
+    "order_date": "2025-04-19",
+    "customer": {
+      "id": "C-020",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 7,
+        "unit_price": 8.25,
+        "discount_pct": 0.05,
+        "revenue": 54.86
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0093",
+    "order_date": "2025-03-23",
+    "customer": {
+      "id": "C-040",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 2,
+        "unit_price": 4.5,
+        "discount_pct": 0.05,
+        "revenue": 8.55
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0094",
+    "order_date": "2025-01-22",
+    "customer": {
+      "id": "C-057",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 8.25,
+        "discount_pct": 0.15,
+        "revenue": 7.01
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0095",
+    "order_date": "2025-03-28",
+    "customer": {
+      "id": "C-057",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 4,
+        "unit_price": 19.25,
+        "discount_pct": 0.1,
+        "revenue": 69.3
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0096",
+    "order_date": "2025-01-16",
+    "customer": {
+      "id": "C-022",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 32.0,
+        "discount_pct": 0.1,
+        "revenue": 115.2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0097",
+    "order_date": "2025-05-15",
+    "customer": {
+      "id": "C-037",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 5,
+        "unit_price": 4.5,
+        "discount_pct": 0.05,
+        "revenue": 21.38
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0098",
+    "order_date": "2025-05-08",
+    "customer": {
+      "id": "C-001",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 81.7
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0099",
+    "order_date": "2025-06-29",
+    "customer": {
+      "id": "C-032",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 2,
+        "unit_price": 4.5,
+        "discount_pct": 0.1,
+        "revenue": 8.1
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0100",
+    "order_date": "2025-01-13",
+    "customer": {
+      "id": "C-008",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 6,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 116.1
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0101",
+    "order_date": "2025-04-08",
+    "customer": {
+      "id": "C-031",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 6,
+        "unit_price": 21.5,
+        "discount_pct": 0.0,
+        "revenue": 129.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0102",
+    "order_date": "2025-02-25",
+    "customer": {
+      "id": "C-017",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 3,
+        "unit_price": 16.75,
+        "discount_pct": 0.1,
+        "revenue": 45.23
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0103",
+    "order_date": "2025-04-25",
+    "customer": {
+      "id": "C-017",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 6,
+        "unit_price": 4.5,
+        "discount_pct": 0.0,
+        "revenue": 27.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0104",
+    "order_date": "2025-03-12",
+    "customer": {
+      "id": "C-023",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 3,
+        "unit_price": 32.0,
+        "discount_pct": 0.1,
+        "revenue": 86.4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0105",
+    "order_date": "2025-05-15",
+    "customer": {
+      "id": "C-009",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 21.5,
+        "discount_pct": 0.15,
+        "revenue": 73.1
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0106",
+    "order_date": "2025-04-23",
+    "customer": {
+      "id": "C-016",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 5,
+        "unit_price": 19.25,
+        "discount_pct": 0.0,
+        "revenue": 96.25
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0107",
+    "order_date": "2025-01-01",
+    "customer": {
+      "id": "C-015",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 5,
+        "unit_price": 4.5,
+        "discount_pct": 0.1,
+        "revenue": 20.25
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0108",
+    "order_date": "2025-03-02",
+    "customer": {
+      "id": "C-027",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 3,
+        "unit_price": 32.0,
+        "discount_pct": 0.05,
+        "revenue": 91.2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0109",
+    "order_date": "2025-05-03",
+    "customer": {
+      "id": "C-018",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 5,
+        "unit_price": 32.0,
+        "discount_pct": 0.05,
+        "revenue": 152.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0110",
+    "order_date": "2025-06-17",
+    "customer": {
+      "id": "C-018",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 5,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 102.12
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0111",
+    "order_date": "2025-01-04",
+    "customer": {
+      "id": "C-003",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 1,
+        "unit_price": 16.75,
+        "discount_pct": 0.1,
+        "revenue": 15.08
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0112",
+    "order_date": "2025-01-11",
+    "customer": {
+      "id": "C-044",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 19.35
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0113",
+    "order_date": "2025-06-15",
+    "customer": {
+      "id": "C-022",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 1,
+        "unit_price": 16.75,
+        "discount_pct": 0.0,
+        "revenue": 16.75
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0114",
+    "order_date": "2025-05-14",
+    "customer": {
+      "id": "C-008",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 4,
+        "unit_price": 4.5,
+        "discount_pct": 0.05,
+        "revenue": 17.1
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0115",
+    "order_date": "2025-06-17",
+    "customer": {
+      "id": "C-016",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 8.25,
+        "discount_pct": 0.1,
+        "revenue": 7.42
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0116",
+    "order_date": "2025-06-24",
+    "customer": {
+      "id": "C-008",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 8.25,
+        "discount_pct": 0.05,
+        "revenue": 7.84
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0117",
+    "order_date": "2025-01-25",
+    "customer": {
+      "id": "C-043",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 21.5,
+        "discount_pct": 0.15,
+        "revenue": 73.1
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0118",
+    "order_date": "2025-04-17",
+    "customer": {
+      "id": "C-054",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 2,
+        "unit_price": 4.5,
+        "discount_pct": 0.15,
+        "revenue": 7.65
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0119",
+    "order_date": "2025-06-21",
+    "customer": {
+      "id": "C-020",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 7,
+        "unit_price": 32.0,
+        "discount_pct": 0.15,
+        "revenue": 190.4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0120",
+    "order_date": "2025-05-01",
+    "customer": {
+      "id": "C-055",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 8.25,
+        "discount_pct": 0.0,
+        "revenue": 8.25
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0121",
+    "order_date": "2025-04-08",
+    "customer": {
+      "id": "C-038",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 1,
+        "unit_price": 19.25,
+        "discount_pct": 0.15,
+        "revenue": 16.36
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0122",
+    "order_date": "2025-03-29",
+    "customer": {
+      "id": "C-056",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 4.5,
+        "discount_pct": 0.1,
+        "revenue": 4.05
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0123",
+    "order_date": "2025-06-21",
+    "customer": {
+      "id": "C-029",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 19.35
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0124",
+    "order_date": "2025-02-12",
+    "customer": {
+      "id": "C-007",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 7,
+        "unit_price": 8.25,
+        "discount_pct": 0.1,
+        "revenue": 51.98
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0125",
+    "order_date": "2025-01-02",
+    "customer": {
+      "id": "C-010",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 7,
+        "unit_price": 19.25,
+        "discount_pct": 0.05,
+        "revenue": 128.01
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0126",
+    "order_date": "2025-04-11",
+    "customer": {
+      "id": "C-057",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 2,
+        "unit_price": 32.0,
+        "discount_pct": 0.15,
+        "revenue": 54.4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0127",
+    "order_date": "2025-02-23",
+    "customer": {
+      "id": "C-052",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 4,
+        "unit_price": 4.5,
+        "discount_pct": 0.0,
+        "revenue": 18.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0128",
+    "order_date": "2025-01-13",
+    "customer": {
+      "id": "C-023",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.0,
+        "revenue": 21.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0129",
+    "order_date": "2025-03-29",
+    "customer": {
+      "id": "C-044",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 6,
+        "unit_price": 8.25,
+        "discount_pct": 0.15,
+        "revenue": 42.07
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0130",
+    "order_date": "2025-04-15",
+    "customer": {
+      "id": "C-010",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 1,
+        "unit_price": 19.25,
+        "discount_pct": 0.05,
+        "revenue": 18.29
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0131",
+    "order_date": "2025-06-25",
+    "customer": {
+      "id": "C-054",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 7,
+        "unit_price": 19.25,
+        "discount_pct": 0.0,
+        "revenue": 134.75
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0132",
+    "order_date": "2025-05-15",
+    "customer": {
+      "id": "C-003",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 5,
+        "unit_price": 32.0,
+        "discount_pct": 0.15,
+        "revenue": 136.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0133",
+    "order_date": "2025-05-05",
+    "customer": {
+      "id": "C-058",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 2,
+        "unit_price": 32.0,
+        "discount_pct": 0.0,
+        "revenue": 64.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0134",
+    "order_date": "2025-03-28",
+    "customer": {
+      "id": "C-053",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 7,
+        "unit_price": 21.5,
+        "discount_pct": 0.0,
+        "revenue": 150.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0135",
+    "order_date": "2025-03-25",
+    "customer": {
+      "id": "C-006",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 7,
+        "unit_price": 8.25,
+        "discount_pct": 0.1,
+        "revenue": 51.98
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0136",
+    "order_date": "2025-04-23",
+    "customer": {
+      "id": "C-031",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 4,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 77.4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0137",
+    "order_date": "2025-02-26",
+    "customer": {
+      "id": "C-031",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 7,
+        "unit_price": 19.25,
+        "discount_pct": 0.0,
+        "revenue": 134.75
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0138",
+    "order_date": "2025-03-22",
+    "customer": {
+      "id": "C-014",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 4,
+        "unit_price": 8.25,
+        "discount_pct": 0.0,
+        "revenue": 33.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0139",
+    "order_date": "2025-05-11",
+    "customer": {
+      "id": "C-040",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 19.35
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0140",
+    "order_date": "2025-01-11",
+    "customer": {
+      "id": "C-039",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 3,
+        "unit_price": 8.25,
+        "discount_pct": 0.0,
+        "revenue": 24.75
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0141",
+    "order_date": "2025-03-16",
+    "customer": {
+      "id": "C-049",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 7,
+        "unit_price": 16.75,
+        "discount_pct": 0.15,
+        "revenue": 99.66
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0142",
+    "order_date": "2025-04-05",
+    "customer": {
+      "id": "C-013",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 3,
+        "unit_price": 32.0,
+        "discount_pct": 0.15,
+        "revenue": 81.6
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0143",
+    "order_date": "2025-04-02",
+    "customer": {
+      "id": "C-051",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 7,
+        "unit_price": 16.75,
+        "discount_pct": 0.15,
+        "revenue": 99.66
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0144",
+    "order_date": "2025-03-30",
+    "customer": {
+      "id": "C-052",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 5,
+        "unit_price": 16.75,
+        "discount_pct": 0.05,
+        "revenue": 79.56
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0145",
+    "order_date": "2025-05-27",
+    "customer": {
+      "id": "C-007",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 1,
+        "unit_price": 19.25,
+        "discount_pct": 0.15,
+        "revenue": 16.36
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0146",
+    "order_date": "2025-03-12",
+    "customer": {
+      "id": "C-014",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 2,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 40.85
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0147",
+    "order_date": "2025-01-31",
+    "customer": {
+      "id": "C-047",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 7,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 142.97
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0148",
+    "order_date": "2025-05-03",
+    "customer": {
+      "id": "C-026",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 1,
+        "unit_price": 16.75,
+        "discount_pct": 0.0,
+        "revenue": 16.75
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0149",
+    "order_date": "2025-03-03",
+    "customer": {
+      "id": "C-052",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 3,
+        "unit_price": 8.25,
+        "discount_pct": 0.1,
+        "revenue": 22.28
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0150",
+    "order_date": "2025-06-16",
+    "customer": {
+      "id": "C-004",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 6,
+        "unit_price": 16.75,
+        "discount_pct": 0.0,
+        "revenue": 100.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0151",
+    "order_date": "2025-05-06",
+    "customer": {
+      "id": "C-028",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 2,
+        "unit_price": 8.25,
+        "discount_pct": 0.1,
+        "revenue": 14.85
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0152",
+    "order_date": "2025-01-01",
+    "customer": {
+      "id": "C-014",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.15,
+        "revenue": 18.27
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0153",
+    "order_date": "2025-04-10",
+    "customer": {
+      "id": "C-011",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Water Bottle",
+        "category": "Lifestyle",
+        "units": 4,
+        "unit_price": 16.75,
+        "discount_pct": 0.05,
+        "revenue": 63.65
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0154",
+    "order_date": "2025-06-26",
+    "customer": {
+      "id": "C-043",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 8.25,
+        "discount_pct": 0.1,
+        "revenue": 7.42
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0155",
+    "order_date": "2025-02-07",
+    "customer": {
+      "id": "C-005",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 8.25,
+        "discount_pct": 0.15,
+        "revenue": 7.01
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0156",
+    "order_date": "2025-03-15",
+    "customer": {
+      "id": "C-008",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 5,
+        "unit_price": 32.0,
+        "discount_pct": 0.0,
+        "revenue": 160.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0157",
+    "order_date": "2025-01-16",
+    "customer": {
+      "id": "C-053",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 6,
+        "unit_price": 4.5,
+        "discount_pct": 0.15,
+        "revenue": 22.95
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0158",
+    "order_date": "2025-05-24",
+    "customer": {
+      "id": "C-030",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 19.35
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0159",
+    "order_date": "2025-03-23",
+    "customer": {
+      "id": "C-001",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 4,
+        "unit_price": 8.25,
+        "discount_pct": 0.0,
+        "revenue": 33.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0160",
+    "order_date": "2025-03-01",
+    "customer": {
+      "id": "C-059",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 3,
+        "unit_price": 4.5,
+        "discount_pct": 0.1,
+        "revenue": 12.15
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0161",
+    "order_date": "2025-03-21",
+    "customer": {
+      "id": "C-014",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 6,
+        "unit_price": 4.5,
+        "discount_pct": 0.05,
+        "revenue": 25.65
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0162",
+    "order_date": "2025-01-25",
+    "customer": {
+      "id": "C-035",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 1,
+        "unit_price": 8.25,
+        "discount_pct": 0.15,
+        "revenue": 7.01
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0163",
+    "order_date": "2025-01-27",
+    "customer": {
+      "id": "C-059",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 6,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 116.1
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0164",
+    "order_date": "2025-04-26",
+    "customer": {
+      "id": "C-029",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 6,
+        "unit_price": 32.0,
+        "discount_pct": 0.05,
+        "revenue": 182.4
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0165",
+    "order_date": "2025-06-05",
+    "customer": {
+      "id": "C-029",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 3,
+        "unit_price": 8.25,
+        "discount_pct": 0.0,
+        "revenue": 24.75
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0166",
+    "order_date": "2025-01-26",
+    "customer": {
+      "id": "C-038",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 3,
+        "unit_price": 4.5,
+        "discount_pct": 0.0,
+        "revenue": 13.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0167",
+    "order_date": "2025-04-17",
+    "customer": {
+      "id": "C-002",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 1,
+        "unit_price": 32.0,
+        "discount_pct": 0.15,
+        "revenue": 27.2
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0168",
+    "order_date": "2025-03-07",
+    "customer": {
+      "id": "C-058",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 6,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 116.1
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0169",
+    "order_date": "2025-01-08",
+    "customer": {
+      "id": "C-024",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 7,
+        "unit_price": 21.5,
+        "discount_pct": 0.1,
+        "revenue": 135.45
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0170",
+    "order_date": "2025-05-11",
+    "customer": {
+      "id": "C-047",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 7,
+        "unit_price": 21.5,
+        "discount_pct": 0.0,
+        "revenue": 150.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0171",
+    "order_date": "2025-03-24",
+    "customer": {
+      "id": "C-043",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 6,
+        "unit_price": 8.25,
+        "discount_pct": 0.15,
+        "revenue": 42.07
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0172",
+    "order_date": "2025-02-24",
+    "customer": {
+      "id": "C-035",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 7,
+        "unit_price": 4.5,
+        "discount_pct": 0.05,
+        "revenue": 29.92
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0173",
+    "order_date": "2025-05-18",
+    "customer": {
+      "id": "C-055",
+      "region": "East"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 5,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 102.12
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0174",
+    "order_date": "2025-06-05",
+    "customer": {
+      "id": "C-028",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 2,
+        "unit_price": 8.25,
+        "discount_pct": 0.1,
+        "revenue": 14.85
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0175",
+    "order_date": "2025-05-04",
+    "customer": {
+      "id": "C-047",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Notebook",
+        "category": "Stationery",
+        "units": 3,
+        "unit_price": 4.5,
+        "discount_pct": 0.15,
+        "revenue": 11.47
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0176",
+    "order_date": "2025-03-04",
+    "customer": {
+      "id": "C-038",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Travel Mug",
+        "category": "Lifestyle",
+        "units": 6,
+        "unit_price": 19.25,
+        "discount_pct": 0.15,
+        "revenue": 98.17
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0177",
+    "order_date": "2025-05-21",
+    "customer": {
+      "id": "C-036",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "USB Hub",
+        "category": "Electronics",
+        "units": 6,
+        "unit_price": 21.5,
+        "discount_pct": 0.05,
+        "revenue": 122.55
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0178",
+    "order_date": "2025-06-21",
+    "customer": {
+      "id": "C-015",
+      "region": "West"
+    },
+    "items": [
+      {
+        "product": "Desk Lamp",
+        "category": "Electronics",
+        "units": 5,
+        "unit_price": 32.0,
+        "discount_pct": 0.05,
+        "revenue": 152.0
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0179",
+    "order_date": "2025-02-05",
+    "customer": {
+      "id": "C-058",
+      "region": "North"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 6,
+        "unit_price": 8.25,
+        "discount_pct": 0.0,
+        "revenue": 49.5
+      }
+    ]
+  },
+  {
+    "order_id": "ORD-0180",
+    "order_date": "2025-06-23",
+    "customer": {
+      "id": "C-007",
+      "region": "South"
+    },
+    "items": [
+      {
+        "product": "Pen Set",
+        "category": "Stationery",
+        "units": 5,
+        "unit_price": 8.25,
+        "discount_pct": 0.15,
+        "revenue": 35.06
+      }
+    ]
+  }
+]
